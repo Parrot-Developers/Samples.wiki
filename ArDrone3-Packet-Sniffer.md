@@ -1,0 +1,1 @@
+For ease of development / analysis of the communication protocol, you can use the packet sniffer at [ardrone3-pcap](https://github.com/Zepheus/ardrone3-pcap) which can show you exactly what the drone is sending.
