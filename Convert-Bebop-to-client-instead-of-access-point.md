@@ -6,6 +6,8 @@ Eventually, this can be put inside /etc/init.d/ to apply this configuration at s
 
 The drone will automatically request an IP using DCHP. A static IP can be obtained by adjusting the ``ipconfig`` command, or using MAC filtering using the access point.
 
+**Remark:** apparently the adapter name changed in newest firmwares from eth0 to wifi_bcm. Make sure to check the adapter using `ifconfig` and change the script accordingly.
+
 ```#!/bin/sh
 ESSID=DroneAP
 DEFAULT_WIFI_SETUP=/sbin/broadcom_setup.sh
